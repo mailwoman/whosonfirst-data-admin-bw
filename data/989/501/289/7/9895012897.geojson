@@ -9,7 +9,20 @@
     "geom:bbox":"24.48947,-25.32691,24.48947,-25.32691",
     "geom:latitude":-25.32691,
     "geom:longitude":24.48947,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"11819292",
+    "gn:asciiname":"Lorolwana",
+    "gn:country_code":"BW",
+    "gn:dem":1088,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308081,
+    "gn:latitude":-25.32691,
+    "gn:longitude":24.48947,
+    "gn:modification_date":"2025-04-18",
+    "gn:name":"Lorolwana",
     "gn:population":2225,
+    "gn:timezone":"Africa/Gaborone",
     "iso:country":"BW",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85669619 (Southern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308081"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895012897,
-    "wof:lastmodified":1795735178,
+    "wof:lastmodified":1795932272,
     "wof:name":"Lorolwana",
     "wof:parent_id":85669619,
     "wof:placetype":"locality",

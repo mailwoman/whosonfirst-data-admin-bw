@@ -9,6 +9,19 @@
     "geom:bbox":"21.5708,-18.40401,21.5708,-18.40401",
     "geom:latitude":-18.40401,
     "geom:longitude":21.5708,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"11819296",
+    "gn:asciiname":"Gani",
+    "gn:country_code":"BW",
+    "gn:dem":1011,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719481,
+    "gn:latitude":-18.40401,
+    "gn:longitude":21.5708,
+    "gn:modification_date":"2024-01-30",
+    "gn:name":"Gani",
+    "gn:timezone":"Africa/Gaborone",
     "iso:country":"BW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669599 (North-West), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719481: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719481"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895012894,
-    "wof:lastmodified":1795735178,
+    "wof:lastmodified":1795932272,
     "wof:name":"Gani",
     "wof:parent_id":85669599,
     "wof:placetype":"locality",

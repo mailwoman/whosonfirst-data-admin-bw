@@ -9,6 +9,19 @@
     "geom:bbox":"20.86249,-22.1548,20.86249,-22.1548",
     "geom:latitude":-22.1548,
     "geom:longitude":20.86249,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"11819300",
+    "gn:asciiname":"Nxogodimo",
+    "gn:country_code":"BW",
+    "gn:dem":1208,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13353901,
+    "gn:latitude":-22.1548,
+    "gn:longitude":20.86249,
+    "gn:modification_date":"2025-06-02",
+    "gn:name":"Nxogodimo",
+    "gn:timezone":"Africa/Gaborone",
     "iso:country":"BW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669589 (Ghanzi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353901: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353901"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895012900,
-    "wof:lastmodified":1795735178,
+    "wof:lastmodified":1795932272,
     "wof:name":"Nxogodimo",
     "wof:parent_id":85669589,
     "wof:placetype":"locality",

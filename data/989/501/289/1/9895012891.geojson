@@ -9,6 +9,19 @@
     "geom:bbox":"24.13679,-18.50142,24.13679,-18.50142",
     "geom:latitude":-18.50142,
     "geom:longitude":24.13679,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11819285",
+    "gn:asciiname":"Savuti",
+    "gn:country_code":"BW",
+    "gn:dem":931,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":12060418,
+    "gn:latitude":-18.50142,
+    "gn:longitude":24.13679,
+    "gn:modification_date":"2019-06-27",
+    "gn:name":"Savuti",
+    "gn:timezone":"Africa/Gaborone",
     "iso:country":"BW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669599 (North-West), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12060418: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12060418"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895012891,
-    "wof:lastmodified":1795735178,
+    "wof:lastmodified":1795932272,
     "wof:name":"Savuti",
     "wof:parent_id":85669599,
     "wof:placetype":"locality",

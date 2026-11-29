@@ -9,7 +9,19 @@
     "geom:bbox":"26.224,-20.564,26.224,-20.564",
     "geom:latitude":-20.564,
     "geom:longitude":26.224,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Sowa",
+    "gn:country_code":"BW",
+    "gn:dem":930,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11593974,
+    "gn:latitude":-20.564,
+    "gn:longitude":26.224,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Sowa",
     "gn:population":2914,
+    "gn:timezone":"Africa/Gaborone",
     "iso:country":"BW",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669649 (Sowa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11593974: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11593974"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012888,
-    "wof:lastmodified":1795735178,
+    "wof:lastmodified":1795932272,
     "wof:name":"Sowa",
     "wof:parent_id":85669649,
     "wof:placetype":"locality",
