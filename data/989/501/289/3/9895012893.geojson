@@ -9,7 +9,20 @@
     "geom:bbox":"27.7518,-21.8765,27.7518,-21.8765",
     "geom:latitude":-21.8765,
     "geom:longitude":27.7518,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11819291",
+    "gn:asciiname":"Mmadinare",
+    "gn:country_code":"BW",
+    "gn:dem":836,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640340,
+    "gn:latitude":-21.8765,
+    "gn:longitude":27.7518,
+    "gn:modification_date":"2024-07-25",
+    "gn:name":"Mmadinare",
     "gn:population":13198,
+    "gn:timezone":"Africa/Gaborone",
     "iso:country":"BW",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85669601 (Central), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640340"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895012893,
-    "wof:lastmodified":1795735178,
+    "wof:lastmodified":1795932272,
     "wof:name":"Mmadinare",
     "wof:parent_id":85669601,
     "wof:placetype":"locality",

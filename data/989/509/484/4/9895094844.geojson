@@ -9,7 +9,19 @@
     "geom:bbox":"25,-18.5,25,-18.5",
     "geom:latitude":-18.5,
     "geom:longitude":25.0,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Chobe District",
+    "gn:country_code":"BW",
+    "gn:dem":1033,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":933840,
+    "gn:latitude":-18.5,
+    "gn:longitude":25,
+    "gn:modification_date":"2025-06-18",
+    "gn:name":"Chobe District",
     "gn:population":28743,
+    "gn:timezone":"Africa/Gaborone",
     "iso:country":"BW",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 933840 (Chobe District): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/933840"
+        },
+        {
+            "citation":"GeoNames row 933840: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/933840"
         }
     ],
@@ -59,7 +76,7 @@
         }
     ],
     "wof:id":9895094844,
-    "wof:lastmodified":1795801381,
+    "wof:lastmodified":1795932272,
     "wof:name":"Chobe",
     "wof:parent_id":85632235,
     "wof:placetype":"region",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.56601,-23.76748,26.56601,-23.76748",
     "geom:latitude":-23.76748,
     "geom:longitude":26.56601,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"7670706",
+    "gn:asciiname":"Dibete",
+    "gn:country_code":"BW",
+    "gn:dem":967,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13410609,
+    "gn:latitude":-23.76748,
+    "gn:longitude":26.56601,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Dibete",
+    "gn:timezone":"Africa/Gaborone",
     "iso:country":"BW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669601 (Central), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13410609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13410609"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895012901,
-    "wof:lastmodified":1795735178,
+    "wof:lastmodified":1795932272,
     "wof:name":"Dibete",
     "wof:parent_id":85669601,
     "wof:placetype":"locality",
